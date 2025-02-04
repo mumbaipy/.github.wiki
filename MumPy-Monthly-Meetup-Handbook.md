@@ -145,7 +145,7 @@ This section describes the overall cycle for planning and running each monthly m
 ## 5. Contact Information
 
 - Email: mumpy DOT py AT gmail DOT com
-- Website: [https://](https://mumbai.pythonindia.org/) 
+- Website: [https://mumbai.pythonindia.org](https://mumbai.pythonindia.org/) 
 - WhatsApp: Refer the WA group
 
 
